@@ -1,13 +1,19 @@
 {
-  "name": "hol-parallel-execution-and-visual-checks",
+  "name": "playwright-parallel-visual-cicd",
   "version": "1.0.0",
-  "description": "",
+  "description": "Playwright suite with parallel execution, visual regression and GitHub Actions CI",
   "main": "index.js",
   "scripts": {
     "test": "playwright test"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "playwright",
+    "e2e",
+    "visual-regression",
+    "qa",
+    "ci"
+  ],
+  "author": "Luis Manco",
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.62.1"
